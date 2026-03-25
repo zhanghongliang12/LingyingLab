@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360" fill="none">
+  <rect width="360" height="360" rx="24" fill="#F3F4F6"/>
+  <rect x="28" y="28" width="304" height="304" rx="16" fill="white" stroke="#D1D5DB" stroke-width="2"/>
+  <path d="M78 78h54v54H78zM228 78h54v54h-54zM78 228h54v54H78z" fill="#111827"/>
+  <path d="M150 78h18v18h-18zM186 78h18v18h-18zM150 114h18v18h-18zM186 114h18v18h-18zM150 150h18v18h-18zM186 150h18v18h-18zM228 150h18v18h-18zM264 150h18v18h-18zM150 228h18v18h-18zM186 228h18v18h-18zM150 264h18v18h-18zM186 264h18v18h-18zM228 228h18v18h-18zM264 228h18v18h-18zM228 264h18v18h-18zM264 264h18v18h-18z" fill="#374151"/>
+  <text x="180" y="336" text-anchor="middle" font-size="18" fill="#6B7280">替换为微信二维码</text>
+</svg>

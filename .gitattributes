@@ -1,0 +1,25 @@
+# Set the default behavior, in case users don't have core.autocrlf set.
+* text=auto
+
+# The above will handle all files NOT found below
+#
+# These files are text and should be normalized (convert CRLF to LF during checkout)
+*.vue text eol=lf
+*.ts text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.ps1 text eol=lf
+
+# PowerShell scripts should use CRLF
+*.ps1 text eol=crlf
+*.ps1 text eol=crlf
+
+# These files are binary and should be left untouched
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.svg binary
+*.pdf binary

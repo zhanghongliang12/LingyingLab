@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="lf-frame" x1="8" y1="12" x2="56" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#7c3aed" />
+    </linearGradient>
+    <linearGradient id="lf-lens" x1="22" y1="22" x2="42" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+  </defs>
+  <rect x="10" y="16" width="44" height="32" rx="10" stroke="url(#lf-frame)" stroke-width="3.5" fill="none" />
+  <circle cx="32" cy="32" r="11" fill="url(#lf-lens)" />
+  <circle cx="32" cy="32" r="4" fill="#ffffff" fill-opacity="0.92" />
+</svg>
